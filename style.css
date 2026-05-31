@@ -1,0 +1,63 @@
+body {
+  background-color: #b9ede7;
+  color: rgb(0,0,0);          
+  padding: 20px;
+}
+.button {
+  border-radius: 50px;
+  border: 50px;
+  padding: 20px 50px;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  display: block; 
+  width: 100%;
+}
+.label {
+  font-size: 50px;
+  line-height: 1.5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding-left: 37px; 
+  position: relative;
+}
+
+.form_radio_btn {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.form_radio_btn label {
+  display: inline-block;
+  padding: 0px 15px;
+  line-height: 50px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+h2 {
+  font-size: 50px;
+  text-align: center;
+  color: #f80f0f;
+  margin-bottom: 25px;
+}
+h3 {
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: rgb(33, 47, 199);
+}
+.rectangle {
+  width: 1490px;          
+  height: 170px; 
+  border-radius: 50px;
+  border: 7px solid rgb(15, 161, 198);
+}
+.padding {
+  padding: 170px
+}
+.big-radio {
+  transform: scale(2); 
+  margin: 10px;
+}

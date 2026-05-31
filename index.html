@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-16">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Анкета с выбором профессии</title>
+</head>
+<body>
+<h2>Профориентационная анкета</h2>
+<p><h3>Ответь на 5 вопросов — узнай, какая профессия тебе подходит</h3></p>
+<form method="post" action="question1">
+<p><b>Ваше имя: <input type="text" name = "username" maxlength="20" size="25" required></b></p>
+<p class = "padding"></p>
+<p><input type="submit" value="Начать" class = "button"> </p>
+</form>
+</body>
+</html>

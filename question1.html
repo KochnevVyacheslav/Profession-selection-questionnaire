@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Анкета с выбором профессии</title>
+</head>
+<body>
+<h2>Профориентационная анкета</h2>
+<p><h3>{{question}}</h3></p>
+<form method="post" action="{{actions[i]}}">
+<p></p>
+<p class = "label"><b><input type="radio" class = "big-radio" name="choice" value="{{answer1}}" required>{{answer1}}</b></p>
+<p class = "label"><b><input type="radio" class = "big-radio" name="choice" value="{{answer2}}" required>{{answer2}}</b></p>
+<p class = "label"><b><input type="radio" class = "big-radio" name="choice" value="{{answer3}}" required>{{answer3}}</b></p>
+<input type="submit" value="Далее" class = "button">
+
+</form>
+</body>
+</html>
